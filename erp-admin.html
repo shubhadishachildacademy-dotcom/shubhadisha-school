@@ -1842,7 +1842,62 @@ body.hw-other-tab #moduleBody>.panel,body.hw-other-tab #moduleBody>section.panel
 #moduleBody input,#moduleBody select{border-radius:9px;min-height:40px}
 @media(max-width:700px){#moduleBody{padding:10px!important}#moduleBody .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}#moduleBody .panel{padding:13px!important;overflow-x:auto}}
 </style>
-<style id="shubhadisha-exam-polish">#moduleBody .panel{border:1px solid #e4ebf3;border-radius:14px;box-shadow:0 3px 12px rgba(24,52,83,.055);overflow:hidden}#moduleBody .panelhead{align-items:center}#moduleBody .panel h2{color:#193b61;font-weight:750}#moduleBody .btn{border-radius:9px;font-weight:650}#moduleBody input,#moduleBody select,#moduleBody textarea{border-radius:9px;border:1px solid #d8e2ef;padding:10px 12px}#moduleBody .tablewrap{border-radius:11px;overflow:auto}#moduleBody table thead th{background:#edf3fa;color:#52647a;font-size:12px;text-transform:uppercase;letter-spacing:.02em}#moduleBody table tbody tr:hover{background:#f5faff}</style></head>
+<style id="shubhadisha-exam-polish">#moduleBody .panel{border:1px solid #e4ebf3;border-radius:14px;box-shadow:0 3px 12px rgba(24,52,83,.055);overflow:hidden}#moduleBody .panelhead{align-items:center}#moduleBody .panel h2{color:#193b61;font-weight:750}#moduleBody .btn{border-radius:9px;font-weight:650}#moduleBody input,#moduleBody select,#moduleBody textarea{border-radius:9px;border:1px solid #d8e2ef;padding:10px 12px}#moduleBody .tablewrap{border-radius:11px;overflow:auto}#moduleBody table thead th{background:#edf3fa;color:#52647a;font-size:12px;text-transform:uppercase;letter-spacing:.02em}#moduleBody table tbody tr:hover{background:#f5faff}</style><style id="shubhadisha-colourful-menu-v1">
+/* Colourful premium navigation: visual-only overrides; navigation IDs and ERP logic unchanged */
+.sidebar .erp-nav-section{border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.055)}
+.sidebar .erp-nav-heading{color:#eaf1ff}
+.sidebar .erp-nav-heading-icon{background:linear-gradient(145deg,#ffffff35,#ffffff12);box-shadow:inset 0 0 0 1px #ffffff25}
+.sidebar .navbtn{position:relative;border:1px solid transparent;transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.sidebar .navbtn .ico{flex:0 0 27px;width:27px;height:27px;border-radius:9px;background:var(--menu-tint)!important;color:var(--menu-color)!important;box-shadow:inset 0 0 0 1px var(--menu-border);font-weight:900}
+.sidebar .navbtn:not(.active){background:linear-gradient(100deg,var(--menu-wash),rgba(255,255,255,.035));border-color:var(--menu-border);color:#f2f6ff}
+.sidebar .navbtn:not(.active):hover{background:linear-gradient(100deg,var(--menu-tint),rgba(255,255,255,.13));border-color:var(--menu-color);transform:translateX(2px);color:#fff}
+.sidebar .navbtn.active{background:linear-gradient(105deg,#fff 0%,var(--menu-wash) 100%);color:#172747;box-shadow:inset 4px 0 var(--menu-color),0 5px 14px #071a4230;border-color:var(--menu-border)}
+.sidebar .navbtn.active .ico{background:var(--menu-tint)!important;color:var(--menu-color)!important}
+/* Each module receives its own consistent accent */
+.sidebar .navbtn[data-page="dashboard"]{--menu-color:#60a5fa;--menu-tint:#dbeafe;--menu-wash:#244b83;--menu-border:#60a5fa55}
+.sidebar .navbtn[data-page="academics"],.sidebar .navbtn[data-page="materials"],.sidebar .navbtn[data-page="syllabus"]{--menu-color:#38bdf8;--menu-tint:#e0f2fe;--menu-wash:#164e70;--menu-border:#38bdf855}
+.sidebar .navbtn[data-page="classmanagement"],.sidebar .navbtn[data-page="homework"],.sidebar .navbtn[data-page="questions"]{--menu-color:#a78bfa;--menu-tint:#ede9fe;--menu-wash:#493477;--menu-border:#a78bfa55}
+.sidebar .navbtn[data-page="exams"]{--menu-color:#fbbf24;--menu-tint:#fef3c7;--menu-wash:#71521b;--menu-border:#fbbf2455}
+.sidebar .navbtn[data-page="birthday"],.sidebar .navbtn[data-page="holidays"],.sidebar .navbtn[data-page="holidayreminders"]{--menu-color:#fb923c;--menu-tint:#ffedd5;--menu-wash:#75401f;--menu-border:#fb923c55}
+.sidebar .navbtn[data-page="students"],.sidebar .navbtn[data-page="admissions"]{--menu-color:#34d399;--menu-tint:#d1fae5;--menu-wash:#155b49;--menu-border:#34d39955}
+.sidebar .navbtn[data-page="attendance"],.sidebar .navbtn[data-page="behaviour"]{--menu-color:#2dd4bf;--menu-tint:#ccfbf1;--menu-wash:#155e63;--menu-border:#2dd4bf55}
+.sidebar .navbtn[data-page="fees"],.sidebar .navbtn[data-page="expenses"]{--menu-color:#fb923c;--menu-tint:#ffedd5;--menu-wash:#75401f;--menu-border:#fb923c55}
+.sidebar .navbtn[data-page="payroll"]{--menu-color:#f472b6;--menu-tint:#fce7f3;--menu-wash:#71345c;--menu-border:#f472b655}
+.sidebar .navbtn[data-page="staff"],.sidebar .navbtn[data-page="leave"],.sidebar .navbtn[data-page="activities"]{--menu-color:#c4b5fd;--menu-tint:#ede9fe;--menu-wash:#493477;--menu-border:#c4b5fd55}
+.sidebar .navbtn[data-page="certificates"],.sidebar .navbtn[data-page="documents"]{--menu-color:#facc15;--menu-tint:#fef9c3;--menu-wash:#685719;--menu-border:#facc1555}
+.sidebar .navbtn[data-page="portals"],.sidebar .navbtn[data-page="meetings"]{--menu-color:#93c5fd;--menu-tint:#dbeafe;--menu-wash:#244b83;--menu-border:#93c5fd55}
+.sidebar .navbtn[data-page="communication"]{--menu-color:#4ade80;--menu-tint:#dcfce7;--menu-wash:#185b38;--menu-border:#4ade8055}
+.sidebar .navbtn[data-page="website"],.sidebar .navbtn[data-page="gallery"]{--menu-color:#22d3ee;--menu-tint:#cffafe;--menu-wash:#15566b;--menu-border:#22d3ee55}
+.sidebar .navbtn[data-page="notices"]{--menu-color:#f9a8d4;--menu-tint:#fce7f3;--menu-wash:#71345c;--menu-border:#f9a8d455}
+.sidebar .navbtn[data-page="library"],.sidebar .navbtn[data-page="classroom"]{--menu-color:#a3e635;--menu-tint:#ecfccb;--menu-wash:#45651c;--menu-border:#a3e63555}
+.sidebar .navbtn[data-page="inventory"],.sidebar .navbtn[data-page="transport"]{--menu-color:#fda4af;--menu-tint:#ffe4e6;--menu-wash:#71313b;--menu-border:#fda4af55}
+.sidebar .navbtn[data-page="reports"]{--menu-color:#67e8f9;--menu-tint:#cffafe;--menu-wash:#15566b;--menu-border:#67e8f955}
+.mobilebar button[data-page="dashboard"] span{color:#2563eb}.mobilebar button[data-page="students"] span{color:#059669}.mobilebar button[data-page="attendance"] span{color:#0d9488}.mobilebar button[data-page="fees"] span{color:#ea580c}
+@media(max-width:720px){.sidebar .navbtn{min-height:43px}.sidebar .navbtn .ico{width:29px;height:29px;flex-basis:29px}.sidebar .erp-nav-section{margin:8px 0;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.sidebar .navbtn{transition:none}}
+</style>
+<style id="shubhadisha-menu-final-readable-v2">
+/* Final high-contrast navigation fix: inserted in the live document head. */
+.sidebar .erp-nav-section{background:#fff!important;border:1px solid #e1e7f1!important}
+.sidebar .erp-nav-heading,.sidebar .erp-nav-heading span,.sidebar .erp-nav-heading i{color:#27385f!important;text-shadow:none!important;opacity:1!important}
+.sidebar .erp-nav-heading{font-size:12px!important;font-weight:900!important;letter-spacing:.45px!important}
+.sidebar .erp-nav-items button.navbtn,.sidebar .erp-nav-items button.navbtn span,.sidebar .erp-nav-items button.navbtn strong,.sidebar .erp-nav-items button.navbtn b,.sidebar .erp-nav-items button.navbtn:not(.active) *{color:#172747!important;text-shadow:none!important;opacity:1!important;-webkit-text-fill-color:#172747!important}
+.sidebar .erp-nav-items button.navbtn{font-size:14px!important;font-weight:800!important;line-height:1.45!important;background:#f1f5fb!important;border:1px solid #cbd5e1!important;min-height:54px;box-shadow:0 2px 6px rgba(15,35,70,.08)!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+1){background:#e8f1ff!important;border-color:#b9d2fb!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+2){background:#e7f7ee!important;border-color:#b8e2c8!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+3){background:#f0eaff!important;border-color:#d2c2f6!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+4){background:#fff0e4!important;border-color:#f0cdb0!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+5){background:#ffebf1!important;border-color:#efc1d0!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+6){background:#e5f6fa!important;border-color:#b8e1e9!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n+7){background:#fff7df!important;border-color:#ead99c!important}
+.sidebar .erp-nav-items button.navbtn:nth-child(8n){background:#e9edff!important;border-color:#c6d0f5!important}
+.sidebar .erp-nav-items button.navbtn .ico,.sidebar .erp-nav-items button.navbtn:not(.active) .ico{color:#263c68!important;-webkit-text-fill-color:#263c68!important;background:#fff!important;border:1px solid #cbd5e1!important;opacity:1!important}
+.sidebar .erp-nav-items button.navbtn.active,.sidebar .erp-nav-items button.navbtn.active span,.sidebar .erp-nav-items button.navbtn.active strong,.sidebar .erp-nav-items button.navbtn.active b{background:#174a86!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important;border-color:#174a86!important;font-weight:900!important}
+.sidebar .erp-nav-items button.navbtn.active .ico{background:#fff!important;color:#174a86!important;-webkit-text-fill-color:#174a86!important;border-color:#fff!important}
+.sidebar .erp-nav-items button.navbtn:focus-visible{outline:3px solid #2563eb!important;outline-offset:2px!important}
+@media(max-width:720px){.sidebar .erp-nav-items button.navbtn{min-height:60px!important;padding:13px 12px!important;font-size:14px!important}.sidebar .erp-nav-heading{font-size:12px!important}}
+</style>
+</head>
 <body>
 
 <div id="supabaseLoginGate">
@@ -1998,7 +2053,9 @@ body.hw-other-tab #moduleBody>.panel,body.hw-other-tab #moduleBody>section.panel
 'use strict';
 const $=(s,r=document)=>r?.querySelector?.(s)||null, $$=(s,r=document)=>r?.querySelectorAll?Array.from(r.querySelectorAll(s)):[];
 const KEY='shubhadisha_erp_v1';
-const today=()=>new Date().toISOString().slice(0,10);
+// Use the device's local calendar date (India), not UTC. toISOString() can show yesterday after local midnight.
+const localDateISO=(date=new Date())=>{const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return `${y}-${m}-${d}`;};
+const today=()=>localDateISO();
 const canonicalClassName=value=>{
  const raw=String(value??'').trim();
  if(!raw)return '';
@@ -2398,7 +2455,7 @@ async function performCloudSync(){
     await syncRows('fees',state.fees||[],['student_id','fee_name','due_date'],x=>{
       const st=stuFor(x); if(!st) return null;
       const feeName=String(x.feeType||x.feeName||'School Fee');
-      const dueDate=asDate(x.dueDate)||asDate(x.paymentDate)||new Date().toISOString().slice(0,10);
+      const dueDate=asDate(x.dueDate)||asDate(x.paymentDate)||localDateISO();
       return {student_id:st.id,fee_name:feeName,amount:Number(x.amount)||0,due_date:dueDate,
         paid_amount:Number(x.paid)||0,payment_date:asDate(x.paymentDate),
         payment_status:(Number(x.paid||0)>=(Number(x.amount)||0))?'paid':(Number(x.paid||0)>0?'partial':'pending'),
@@ -2565,7 +2622,7 @@ async function performCloudSync(){
         title:String(item.title||'Notice'),
         body:String(item.details||item.body||''),
         notice_type:String(item.audience||item.noticeType||'সকল'),
-        publish_date:asDate(item.publishDate)||asDate(item.date)||new Date().toISOString().slice(0,10),
+        publish_date:asDate(item.publishDate)||asDate(item.date)||localDateISO(),
         expiry_date:asDate(item.expiryDate),
         is_published:(item.published===true||item.isPublished===true||String(item.status||'').toLowerCase()==='published'||item.status==='প্রকাশিত'),
         thumbnail_url:String(lu(item.thumbnailStoragePath||item.thumbnail_storage_path)||(/^https?:\/\//i.test(String(item.thumbnail||''))?String(item.thumbnail):''))||null
@@ -2577,7 +2634,7 @@ async function performCloudSync(){
         .from('notices').select('id,title,body,notice_type,publish_date,expiry_date,is_published,created_by,thumbnail_url');
       if(noticeReadError) throw new Error('notices read: '+noticeReadError.message);
       for(const item of (state.notices||[])){
-        const publishedDate=asDate(item.publishDate)||asDate(item.date)||new Date().toISOString().slice(0,10);
+        const publishedDate=asDate(item.publishDate)||asDate(item.date)||localDateISO();
         const payload={
           title:String(item.title||'Notice'),
           body:String(item.details||item.body||''),
@@ -2778,7 +2835,7 @@ async function publishPortalProjection(){
       .select('id,title,body,notice_type,publish_date,expiry_date,is_published')
       .eq('is_published',true).order('publish_date',{ascending:false}).limit(50);
     if(dbNoticeError)throw dbNoticeError;
-    projectedNotices=(dbNotices||[]).filter(n=>!n.expiry_date||String(n.expiry_date)>=new Date().toISOString().slice(0,10))
+    projectedNotices=(dbNotices||[]).filter(n=>!n.expiry_date||String(n.expiry_date)>=localDateISO())
       .map(n=>publicPortalItem(n,'notices')).filter(Boolean);
   }catch(noticeError){
     console.warn('Published notices table could not be read; using ERP notice cache:',noticeError);
@@ -3057,7 +3114,7 @@ function renderWebsiteManagement(tab){
   bannerImage:'',aboutTitle:'আমাদের বিদ্যালয়',aboutText:'বিদ্যালয়ের পরিচিতি এখানে লিখুন।',
   principalName:'',principalMessage:'',principalPhoto:'',aboutImage:'',teacherNote:'',teacherNames:'',
   admissionTitle:'Admission Open',admissionText:'ভর্তির নিয়ম, প্রয়োজনীয় নথি ও যোগাযোগের তথ্য এখানে লিখুন।',
-  academicText:'Pre-Primary থেকে Class XII পর্যন্ত শ্রেণি ও একাডেমিক তথ্য এখানে লিখুন।',
+  academicTitle:'শ্রেণিভিত্তিক শিক্ষার পথচলা',academicText:'Pre-Primary থেকে Class XII পর্যন্ত শ্রেণি ও একাডেমিক তথ্য এখানে লিখুন।',
   rulesText:'বিদ্যালয়ের নিয়মাবলি এখানে লিখুন।',address:'Paschim Mallickpara, Dhupguri, Jalpaiguri, West Bengal',phone:'',email:'',
   featureCards:[
    {icon:'🏫',title:'Pre-Primary – XII',description:'আমাদের শ্রেণি বিভাগ · Learning journey',target:'academics'},
@@ -3072,8 +3129,8 @@ function renderWebsiteManagement(tab){
  const c=state.websiteContent;
  if(tab===0){
   const sections=[['Homepage & Banner','হোমপেজের শিরোনাম, পরিচিতি ও ব্যানার'],['About School','বিদ্যালয়ের পরিচিতি'],['Principal Profile','প্রধান শিক্ষকের পরিচিতি'],['Teacher Profiles','শিক্ষক পরিচিতি'],['Admission Information','ভর্তি সংক্রান্ত তথ্য'],['Academic Information','শ্রেণি ও একাডেমিক তথ্য'],['Rules & Regulations','বিদ্যালয়ের নিয়মাবলি'],['Contact Information','ঠিকানা ও যোগাযোগ'],['Homepage Feature Cards','হোমপেজের চারটি কার্ডের আইকন, লেখা ও লিংক']];
-  $('#moduleBody').innerHTML=`<section class="panel"><div class="panelhead"><div><h2>🌐 Public Website Content Centre</h2><p>ERP থেকে ওয়েবসাইটের প্রকাশযোগ্য তথ্য পরিচালনা করুন</p></div><span class="pill ${c.websitePublished?'green':'amber'}">${c.websitePublished?'Published':'Draft'}</span></div><div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="stat"><div class="stathead">School Website</div><div class="statnum">${c.websitePublished?'Live':'Draft'}</div><div class="statnote">প্রকাশের অবস্থা</div></div><div class="stat"><div class="stathead">Content Sections</div><div class="statnum">9</div><div class="statnote">পরিচালনাযোগ্য বিভাগ</div></div></div><div class="two">${sections.map((x,i)=>`<button class="quick" type="button" data-website-tab="${i+1}"><span class="qicon">${['🏠','🏫','👨‍🏫','👩‍🏫','📝','📚','📜','☎️','🧩'][i]}</span><span><strong>${x[0]}</strong><small>${x[1]}</small></span></button>`).join('')}</div><div class="hint" style="margin-top:14px">প্রথমে সংশ্লিষ্ট বিভাগে তথ্য লিখে Save করুন। প্রকাশিত তথ্য portal_shared_data-এর বিদ্যমান payload-এ সংরক্ষিত হবে; নতুন Database Table তৈরি হবে না।</div><div class="formactions"><button class="btn ${c.websitePublished?'secondary':'success'}" type="button" id="websitePublishToggle">${c.websitePublished?'⏸ Unpublish Content':'🚀 Publish Website Content'}</button></div></section>`;
-  $('#websitePublishToggle').onclick=()=>{c.websitePublished=!c.websitePublished;c.updatedAt=new Date().toISOString();state.websiteContent={...c};save();toast(c.websitePublished?'Website content publish status Supabase-এ পাঠানো হয়েছে।':'Website content draft করা হয়েছে।');renderWebsiteManagement(0)};
+  $('#moduleBody').innerHTML=`<section class="panel"><div class="panelhead"><div><h2>🌐 Public Website Content Centre</h2><p>ERP থেকে ওয়েবসাইটের প্রকাশযোগ্য তথ্য পরিচালনা করুন</p></div><span class="pill ${c.websitePublished?'green':'amber'}">${c.websitePublished?'Published':'Draft'}</span></div><div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="stat"><div class="stathead">School Website</div><div class="statnum">${c.websitePublished?'Live':'Draft'}</div><div class="statnote">প্রকাশের অবস্থা</div></div><div class="stat"><div class="stathead">Content Sections</div><div class="statnum">9</div><div class="statnote">পরিচালনাযোগ্য বিভাগ</div></div></div><div class="two">${sections.map((x,i)=>`<button class="quick" type="button" data-website-tab="${i+1}"><span class="qicon">${['🏠','🏫','👨‍🏫','👩‍🏫','📝','📚','📜','☎️','🧩'][i]}</span><span><strong>${x[0]}</strong><small>${x[1]}</small></span></button>`).join('')}</div><div class="hint" style="margin-top:14px">যে কোনও বিভাগে তথ্য বদলে Save করলেই Auto-Publish হবে। Supabase Cloud Sync সম্পূর্ণ হলে Public Website-এ আপডেট পৌঁছাবে; নতুন Database Table লাগবে না।</div><div class="formactions"><button class="btn ${c.websitePublished?'secondary':'success'}" type="button" id="websitePublishToggle">${c.websitePublished?'⏸ Unpublish Content':'🚀 Publish Website Content'}</button></div></section>`;
+  $('#websitePublishToggle').onclick=()=>{c.websitePublished=!c.websitePublished;c.updatedAt=new Date().toISOString();state.websiteContent={...c};save();toast(c.websitePublished?'Publish অনুরোধ পাঠানো হয়েছে। Cloud Sync 100% হলে Public Website রিফ্রেশ করে দেখুন।':'Website content Draft করা হয়েছে।');renderWebsiteManagement(0)};
   $$('[data-website-tab]').forEach(b=>b.addEventListener('click',()=>{currentTab.website=Number(b.dataset.websiteTab);renderModule('website')}));return;
  }
  if(tab===9){
@@ -3081,23 +3138,33 @@ function renderWebsiteManagement(tab){
   const targets=[['academics','শ্রেণি বিভাগ'],['about','দ্বিভাষিক শিক্ষা / About'],['teacherCare','Student Care'],['materials','Digital Learning']];
   $('#moduleBody').innerHTML=`<section class="panel"><div class="panelhead"><div><h2>Homepage Feature Cards</h2><p>হোমপেজের চারটি কার্ডের লেখা, আইকন ও ক্লিকের গন্তব্য পরিবর্তন করুন</p></div><button class="btn secondary" type="button" data-website-back>← Dashboard</button></div><form id="websiteFeatureCardsForm"><div class="formgrid">${cards.map((card,i)=>`<div class="field full" style="border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:12px"><strong>কার্ড ${i+1}</strong><label>Icon / Emoji</label><input name="icon${i}" maxlength="8" value="${esc(card.icon||'')}"><label>শিরোনাম</label><input name="title${i}" value="${esc(card.title||'')}"><label>বিবরণ</label><input name="description${i}" value="${esc(card.description||'')}"><label>ক্লিক করলে কোথায় যাবে</label><select name="target${i}">${targets.map(([v,l])=>`<option value="${v}" ${card.target===v?'selected':''}>${l}</option>`).join('')}</select></div>`).join('')}</div><div class="formactions"><button class="btn" type="submit">💾 চারটি কার্ড Save করুন</button></div></form></section>`;
   $$('[data-website-back]').forEach(b=>b.addEventListener('click',()=>{currentTab.website=0;renderModule('website')}));
-  $('#websiteFeatureCardsForm').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.currentTarget);c.featureCards=cards.map((card,i)=>({icon:String(fd.get('icon'+i)||'').trim(),title:String(fd.get('title'+i)||'').trim(),description:String(fd.get('description'+i)||'').trim(),target:String(fd.get('target'+i)||'academics')}));state.websiteContent={...c,updatedAt:new Date().toISOString()};save();toast('চারটি Homepage Feature Card সংরক্ষণের জন্য পাঠানো হয়েছে। Cloud Sync status দেখুন।');};
+  $('#websiteFeatureCardsForm').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.currentTarget);c.featureCards=cards.map((card,i)=>({icon:String(fd.get('icon'+i)||'').trim(),title:String(fd.get('title'+i)||'').trim(),description:String(fd.get('description'+i)||'').trim(),target:String(fd.get('target'+i)||'academics')}));c.websitePublished=true;state.websiteContent={...c,websitePublished:true,updatedAt:new Date().toISOString()};save();toast('Homepage Feature Card Save হয়েছে। Cloud Sync সম্পূর্ণ হলে Public Website-এ স্বয়ংক্রিয়ভাবে প্রকাশিত হবে।');};
   return;
  }
  const configs={
   1:{title:'Homepage & Banner',fields:[['schoolName','বিদ্যালয়ের পূর্ণ নাম','text'],['tagline','Tagline','text'],['heroTitle','হোমপেজের প্রধান শিরোনাম','text'],['heroText','হোমপেজের পরিচিতি','textarea'],['bannerImage','Banner Image URL (https://)','url']]},
   2:{title:'About School',fields:[['aboutTitle','শিরোনাম','text'],['aboutText','বিদ্যালয়ের পরিচিতি','textarea'],['aboutImage','About Section Image URL (https://)','url']]},
   3:{title:'Principal Profile',fields:[['principalName','প্রধান শিক্ষকের নাম','text'],['principalMessage','প্রধান শিক্ষকের বার্তা','textarea'],['principalPhoto','ছবির URL (https://)','url']]},
-  4:{title:'Teacher Profiles',fields:[['teacherNote','শিক্ষক পরিচিতি সংক্রান্ত নোট','textarea'],['teacherNames','শিক্ষক-শিক্ষিকাদের নাম (প্রতি লাইনে একজন)','textarea']]},
+  4:{title:'Teacher Profiles',fields:[['teacherNote','শিক্ষক পরিচিতি সংক্রান্ত নোট','textarea'],['teacherProfilesText','প্রতি লাইনে একজন শিক্ষক: নাম | পদবি | বিষয় | ছবির HTTPS URL','textarea']]},
   5:{title:'Admission Information',fields:[['admissionTitle','ভর্তির শিরোনাম','text'],['admissionText','ভর্তির নিয়ম ও তথ্য','textarea']]},
-  6:{title:'Academic Information',fields:[['academicText','শ্রেণি, বিষয় ও একাডেমিক তথ্য','textarea']]},
-  7:{title:'Rules & Regulations',fields:[['rulesText','বিদ্যালয়ের নিয়মাবলি','textarea']]},
-  8:{title:'Contact Information',fields:[['address','ঠিকানা','textarea'],['phone','ফোন নম্বর','tel'],['email','ইমেল','email']]}
+  6:{title:'Academic Information',fields:[['academicTitle','একাডেমিক বিভাগের শিরোনাম','text'],['academicText','শ্রেণি, বিষয় ও একাডেমিক তথ্য','textarea']]},
+  7:{title:'Rules & Regulations',fields:[['rulesText','বিদ্যালয়ের নিয়মাবলি (প্রতি নিয়ম নতুন লাইনে লিখুন)','textarea']]},
+  8:{title:'Contact Information',fields:[['address','সম্পূর্ণ ঠিকানা','textarea'],['phone','ফোন নম্বর (একাধিক হলে / দিয়ে আলাদা করুন)','tel'],['email','ইমেল','email']]}
  };
  const cfg=configs[tab];if(!cfg){renderWebsiteManagement(0);return;}
- $('#moduleBody').innerHTML=`<section class="panel"><div class="panelhead"><div><h2>${cfg.title}</h2><p>এখানে পরিবর্তন করে Save করুন</p></div><button class="btn secondary" type="button" data-website-back>← Dashboard</button></div><form id="websiteContentForm"><div class="formgrid">${cfg.fields.map(([key,label,type])=>`<div class="field ${type==='textarea'?'full':''}"><label>${label}</label>${type==='textarea'?`<textarea name="${key}" rows="5">${esc(c[key]||'')}</textarea>`:`<input type="${type}" name="${key}" value="${esc(c[key]||'')}">`}</div>`).join('')}</div><div class="formactions"><button class="btn secondary" type="button" data-website-back>বাতিল</button><button class="btn" type="submit">💾 Save Content</button></div></form></section>`;
+ const teacherLines=Array.isArray(c.teacherProfiles)&&c.teacherProfiles.length?c.teacherProfiles.map(t=>[t.name,t.designation,t.subject,t.photo].map(v=>String(v||'').replace(/[|\n]/g,' ')).join(' | ')).join('\n'):(c.teacherNames||'');
+ const imageFieldKeys=['bannerImage','aboutImage','principalPhoto'];
+ const imagePicker=(key,label,multiple=false)=>`<div class="field full" style="margin-top:8px"><label>${label}</label><input type="file" name="${key}File" accept="image/*" ${multiple?'multiple':''} style="display:block;width:100%;padding:12px;background:#fff;border:1px solid #cbd5e1;border-radius:12px"><small class="muted">মোবাইলের Gallery / Photos থেকে ছবি বেছে নিন। JPG, PNG বা WebP ব্যবহার করুন।</small><div id="${key}Preview" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"></div></div>`;
+ const extraImageControls=tab===3?imagePicker('principalPhoto','প্রধান শিক্ষকের ছবি নির্বাচন করুন'):tab===4?imagePicker('teacherPhotos','শিক্ষকদের ছবি নির্বাচন করুন (তালিকার একই ক্রমে; একাধিক ছবি বাছতে পারবেন)',true):tab===1?imagePicker('bannerImage','ব্যানার ছবি নির্বাচন করুন'):tab===2?imagePicker('aboutImage','বিদ্যালয়ের ছবি নির্বাচন করুন'):'';
+ $('#moduleBody').innerHTML=`<section class="panel"><div class="panelhead"><div><h2>${cfg.title}</h2><p>পরিবর্তন করে Save করুন। Save হলেই Public Website-এ Auto-Publish হবে।</p></div><button class="btn secondary" type="button" data-website-back>← Dashboard</button></div><form id="websiteContentForm"><div class="formgrid">${cfg.fields.map(([key,label,type])=>{const value=key==='teacherProfilesText'?teacherLines:(c[key]||'');return `<div class="field ${type==='textarea'?'full':''}"><label>${label}</label>${type==='textarea'?`<textarea name="${key}" rows="${key==='teacherProfilesText'?8:6}" placeholder="${key==='teacherProfilesText'?'উদাহরণ: রীতা দাস | সহকারী শিক্ষিকা | বাংলা | ছবির URL (ঐচ্ছিক)':''}">${esc(value)}</textarea>`:`<input type="${type}" name="${key}" value="${esc(value)}">`}</div>`;}).join('')}${extraImageControls}</div><div class="hint">ছবি নির্বাচন করলে Supabase-এর school-files Storage-এ আপলোড হবে। Teacher Profiles-এ একাধিক ছবি বাছলে তালিকার প্রথম শিক্ষকের জন্য প্রথম ছবি, দ্বিতীয় শিক্ষকের জন্য দ্বিতীয় ছবি এভাবে যুক্ত হবে। Save করলেই পরিবর্তন Public Website-এ প্রকাশিত হবে।</div><div class="formactions"><button class="btn secondary" type="button" data-website-back>বাতিল</button><button class="btn" type="submit">💾 Save Content</button></div></form></section>`;
  $$('[data-website-back]').forEach(b=>b.addEventListener('click',()=>{currentTab.website=0;renderModule('website')}));
- $('#websiteContentForm').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.currentTarget);for(const [k,v] of fd.entries())c[k]=String(v).trim();state.websiteContent={...c,updatedAt:new Date().toISOString()};save();toast('Website content ERP-তে সংরক্ষণের জন্য পাঠানো হয়েছে। Cloud Sync status যাচাই করুন।');};
+ const previewInput=(name,multiple=false)=>{const input=$(`#websiteContentForm input[name="${name}File"]`);if(!input)return;input.addEventListener('change',()=>{const box=$(`#${name}Preview`);if(!box)return;box.innerHTML='';Array.from(input.files||[]).forEach(file=>{if(!file.type.startsWith('image/'))return;const img=document.createElement('img');img.alt='নির্বাচিত ছবির Preview';img.style.cssText='width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid #cbd5e1';img.src=URL.createObjectURL(file);box.appendChild(img);});});};
+ ['principalPhoto','teacherPhotos','bannerImage','aboutImage'].forEach(k=>previewInput(k,k==='teacherPhotos'));
+ $('#websiteContentForm').onsubmit=async e=>{e.preventDefault();const form=e.currentTarget,fd=new FormData(form),submit=form.querySelector('button[type="submit"]');if(submit.disabled)return;submit.disabled=true;submit.textContent='⏳ ছবি আপলোড ও Save হচ্ছে…';try{for(const key of imageFieldKeys){const value=String(fd.get(key)||'').trim();if(value&&!/^https:\/\//i.test(value))throw new Error('ছবির URL অবশ্যই https:// দিয়ে শুরু হতে হবে।');}for(const [k,v] of fd.entries()){if(k==='teacherProfilesText'||k.endsWith('File'))continue;c[k]=String(v).trim();}
+  const singleMap=[['principalPhoto','principalPhotoStoragePath'],['bannerImage','bannerImageStoragePath'],['aboutImage','aboutImageStoragePath']];for(const [field,pathKey] of singleMap){const file=form.querySelector(`input[name="${field}File"]`)?.files?.[0];if(file){const up=await uploadSchoolFile(file,'website');c[field]=up.url;c[pathKey]=up.path;}}
+  if(tab===4){const raw=String(fd.get('teacherProfilesText')||'');const profiles=raw.split(/\r?\n/).map(line=>line.trim()).filter(Boolean).map(line=>{const [name,designation,subject,photo]=line.split('|').map(x=>String(x||'').trim());return {name,designation,subject,photo:/^https:\/\//i.test(photo||'')?photo:''};}).filter(t=>t.name);const files=Array.from(form.querySelector('input[name="teacherPhotosFile"]')?.files||[]);for(let i=0;i<profiles.length&&i<files.length;i++){const up=await uploadSchoolFile(files[i],'website/teachers');profiles[i].photo=up.url;profiles[i].photoStoragePath=up.path;}c.teacherProfiles=profiles;c.teacherNames=profiles.map(t=>t.name).join('\n');}
+  c.websitePublished=true;state.websiteContent={...c,websitePublished:true,updatedAt:new Date().toISOString()};save();toast('Website Content Save হয়েছে এবং Auto-Publish চালু হয়েছে। Cloud Sync সম্পূর্ণ হলে Public Website-এ আপডেট দেখা যাবে।');
+ }catch(err){console.error('Website CMS image upload:',err);toast('Save/Upload হয়নি: '+(err.message||err));}finally{submit.disabled=false;submit.textContent='💾 Save Content';}};
 }
 
 function renderBirthdayModule(tab){
@@ -3143,7 +3210,7 @@ function renderBirthdayModule(tab){
   $('#bdayWishFill').onclick=()=>{const s=selected();if(!s){toast('প্রাপক নির্বাচন করুন');return}$('#bdayWishText').value=$('#bdayWishLang').value==='en'?`Happy Birthday, ${s._displayName}! 🎂 Wishing you good health, happiness and a bright future. — Paschim Mallickpara Shubhadisha Child Academy`:`শুভ জন্মদিন, ${s._displayName}! 🎂 তোমার সুস্বাস্থ্য, আনন্দ ও উজ্জ্বল ভবিষ্যৎ কামনা করি। — Paschim Mallickpara Shubhadisha Child Academy`};
   $('#bdayWishCopy').onclick=()=>{const t=$('#bdayWishText').value;navigator.clipboard?.writeText(t).then(()=>toast('বার্তা কপি হয়েছে')).catch(()=>toast('বার্তাটি নির্বাচন করে কপি করুন'))};
   $('#bdayWishWA').onclick=()=>{const s=selected();if(!s){toast('প্রাপক নির্বাচন করুন');return}const p=phoneOf(s);if(!p){toast('মোবাইল নম্বর পাওয়া যায়নি');return}window.open('https://wa.me/'+p+'?text='+encodeURIComponent($('#bdayWishText').value),'_blank','noopener')};
-  $('#bdayWishSave').onclick=()=>{const s=selected();if(!s){toast('প্রাপক নির্বাচন করুন');return}wishes.push({_id:id(),date:new Date().toISOString().slice(0,10),recipientId:s._id,name:s._displayName,message:$('#bdayWishText').value,status:'Draft'});state.birthdayWishes=wishes;save();toast('Birthday Wish Draft সংরক্ষিত হয়েছে');renderBirthdayModule(3)};
+  $('#bdayWishSave').onclick=()=>{const s=selected();if(!s){toast('প্রাপক নির্বাচন করুন');return}wishes.push({_id:id(),date:localDateISO(),recipientId:s._id,name:s._displayName,message:$('#bdayWishText').value,status:'Draft'});state.birthdayWishes=wishes;save();toast('Birthday Wish Draft সংরক্ষিত হয়েছে');renderBirthdayModule(3)};
   document.querySelectorAll('[data-wish-view]').forEach(b=>b.onclick=()=>{const w=wishes.find(x=>x._id===b.dataset.wishView);if(w)alert(w.name+'\n'+w.message)});
   document.querySelectorAll('[data-wish-delete]').forEach(b=>b.onclick=()=>{if(!confirm('এই Draft মুছবেন?'))return;const i=wishes.findIndex(x=>x._id===b.dataset.wishDelete);if(i>=0)wishes.splice(i,1);save();renderBirthdayModule(3)});return;
  }
@@ -4091,7 +4158,7 @@ function renderFeesWorkspace(tab){
   function selectedFees(){const ids=[...dueList.querySelectorAll('.fee-due-check:checked')].map(x=>x.value);return fees.filter(f=>ids.includes(f._id)&&dueOf(f)>0)}
   function updateSummary(){const sel=selectedFees(),sum=sel.reduce((a,f)=>a+dueOf(f),0),disc=Math.max(0,Number($('#feePayDiscount')?.value)||0);$('#feeSelectedCount')&&($('#feeSelectedCount').textContent=String(sel.length));$('#feeSelectedDue')&&($('#feeSelectedDue').textContent=money(sum));$('#feeSummaryDiscount')&&($('#feeSummaryDiscount').textContent=money(disc));$('#feePayable')&&($('#feePayable').textContent=money(Math.max(0,sum-disc)));const amt=$('#feePayAmount');if(amt&&(!amt.dataset.userEdited||amt.value===''))amt.value=String(Math.max(0,sum-disc));$('#feePaySummary')&&($('#feePaySummary').textContent=`নির্বাচিত বকেয়া ${money(sum)} − Discount ${money(disc)} = Payable ${money(Math.max(0,sum-disc))}`);}
   search.addEventListener('input',showMatches);classFilter?.addEventListener('change',()=>{selectedStudentId='';card.style.display='none';controls.style.display='none';dueList.innerHTML='<div class="hint">শ্রেণি অনুযায়ী শিক্ষার্থী নির্বাচন করুন।</div>';showMatches()});matches.addEventListener('click',e=>{const b=e.target.closest('[data-fee-student]');if(!b)return;selectedStudentId=b.dataset.feeStudent;const st=students.find(x=>x._id===selectedStudentId);search.value=st?`${st.studentName} · ${st.admissionNo||''}`:'';matches.style.display='none';renderStudentFees()});$('#feePayDiscount')?.addEventListener('input',updateSummary);$('#feePayAmount')?.addEventListener('input',e=>{e.currentTarget.dataset.userEdited='1'});
-  $('#feePaySubmit').addEventListener('click',()=>{const st=students.find(x=>x._id===selectedStudentId),sel=selectedFees();if(!st){toast('আগে শিক্ষার্থী নির্বাচন করুন');return}if(!sel.length){toast('কমপক্ষে একটি বকেয়া ফি নির্বাচন করুন');return}const total=sel.reduce((a,f)=>a+dueOf(f),0),discount=Math.max(0,Number($('#feePayDiscount').value)||0),received=Math.max(0,Number($('#feePayAmount').value)||0);if(discount>total||received<=0||received>total-discount){toast('পেমেন্ট ও Discount-এর অঙ্ক যাচাই করুন');return}if(!$('#feePayDate').value){toast('পেমেন্টের তারিখ দিন');return}if(sel.some(f=>Number(f.paid||0)>=Number(f.amount||0))){toast('নির্বাচিত ফি-র মধ্যে ইতিমধ্যে সম্পূর্ণ জমা থাকা রেকর্ড আছে। তালিকা রিফ্রেশ করে আবার নির্বাচন করুন।');renderStudentFees();return}let remaining=received;const receiptCfg=state.feeSettings||{};const receiptPrefix=String(receiptCfg.receiptPrefix||'SHU-FEE').trim().replace(/[^A-Za-z0-9_-]/g,'').slice(0,20)||'SHU-FEE';const receiptToken=(globalThis.crypto?.randomUUID?.()||Math.random().toString(36).slice(2,10).toUpperCase()).replace(/-/g,'').slice(0,12).toUpperCase();const receiptNo=receiptPrefix+'-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+receiptToken;sel.forEach((fee,i)=>{const oldDue=dueOf(fee);const shareDisc=i===sel.length-1?discount:Math.round(discount*oldDue/total*100)/100;const payable=Math.max(0,oldDue-shareDisc);const part=Math.min(payable,remaining);remaining=Math.max(0,remaining-part);fee.discount=(Number(fee.discount)||0)+shareDisc;fee.paid=(Number(fee.paid)||0)+part;fee.due=Math.max(0,Number(fee.amount||0)-Number(fee.paid||0)-Number(fee.discount||0));fee.status=fee.due===0?'জমা':fee.paid>0?'আংশিক':'বকেয়া';fee.paymentDate=$('#feePayDate').value;fee.method=$('#feePayMethod').value;fee.receiptNo=receiptNo;if(part>0)transactions.push({_id:id(),feeId:fee._id,studentId:st._id,studentName:st.studentName,admissionNo:st.admissionNo||'',className:st.className||'',feeType:fee.feeType,month:fee.month||'',amount:part,discount:shareDisc,amountDue:fee.amount,lateFine:Number(fee.lateFine)||0,paymentDate:$('#feePayDate').value,method:$('#feePayMethod').value,reference:$('#feePayReference').value,collector:$('#feePayCollector').value,receiptNo,notes:'Fee Collection'});});audit.push({_id:id(),date:today(),action:'ফি আদায়',details:`${st.studentName}: ${money(received)} · ${receiptNo}`});save();toast('পেমেন্ট সংরক্ষিত হয়েছে। রসিদ প্রিন্ট করতে Payment History-তে যান। রসিদ নম্বর: '+receiptNo);currentTab.fees=4;renderModule('fees')});return
+  $('#feePaySubmit').addEventListener('click',()=>{const st=students.find(x=>x._id===selectedStudentId),sel=selectedFees();if(!st){toast('আগে শিক্ষার্থী নির্বাচন করুন');return}if(!sel.length){toast('কমপক্ষে একটি বকেয়া ফি নির্বাচন করুন');return}const total=sel.reduce((a,f)=>a+dueOf(f),0),discount=Math.max(0,Number($('#feePayDiscount').value)||0),received=Math.max(0,Number($('#feePayAmount').value)||0);if(discount>total||received<=0||received>total-discount){toast('পেমেন্ট ও Discount-এর অঙ্ক যাচাই করুন');return}if(!$('#feePayDate').value){toast('পেমেন্টের তারিখ দিন');return}if(sel.some(f=>Number(f.paid||0)>=Number(f.amount||0))){toast('নির্বাচিত ফি-র মধ্যে ইতিমধ্যে সম্পূর্ণ জমা থাকা রেকর্ড আছে। তালিকা রিফ্রেশ করে আবার নির্বাচন করুন।');renderStudentFees();return}let remaining=received;const receiptCfg=state.feeSettings||{};const receiptPrefix=String(receiptCfg.receiptPrefix||'SHU-FEE').trim().replace(/[^A-Za-z0-9_-]/g,'').slice(0,20)||'SHU-FEE';const receiptToken=(globalThis.crypto?.randomUUID?.()||Math.random().toString(36).slice(2,10).toUpperCase()).replace(/-/g,'').slice(0,12).toUpperCase();const receiptNo=receiptPrefix+'-'+localDateISO().replace(/-/g,'')+'-'+receiptToken;sel.forEach((fee,i)=>{const oldDue=dueOf(fee);const shareDisc=i===sel.length-1?discount:Math.round(discount*oldDue/total*100)/100;const payable=Math.max(0,oldDue-shareDisc);const part=Math.min(payable,remaining);remaining=Math.max(0,remaining-part);fee.discount=(Number(fee.discount)||0)+shareDisc;fee.paid=(Number(fee.paid)||0)+part;fee.due=Math.max(0,Number(fee.amount||0)-Number(fee.paid||0)-Number(fee.discount||0));fee.status=fee.due===0?'জমা':fee.paid>0?'আংশিক':'বকেয়া';fee.paymentDate=$('#feePayDate').value;fee.method=$('#feePayMethod').value;fee.receiptNo=receiptNo;if(part>0)transactions.push({_id:id(),feeId:fee._id,studentId:st._id,studentName:st.studentName,admissionNo:st.admissionNo||'',className:st.className||'',feeType:fee.feeType,month:fee.month||'',amount:part,discount:shareDisc,amountDue:fee.amount,lateFine:Number(fee.lateFine)||0,paymentDate:$('#feePayDate').value,method:$('#feePayMethod').value,reference:$('#feePayReference').value,collector:$('#feePayCollector').value,receiptNo,notes:'Fee Collection'});});audit.push({_id:id(),date:today(),action:'ফি আদায়',details:`${st.studentName}: ${money(received)} · ${receiptNo}`});save();toast('পেমেন্ট সংরক্ষিত হয়েছে। রসিদ প্রিন্ট করতে Payment History-তে যান। রসিদ নম্বর: '+receiptNo);currentTab.fees=4;renderModule('fees')});return
  }
  if(tab===2){
   $('#moduleBody').innerHTML=`<section class="panel"><h2>Fee Structure / ফি কাঠামো</h2><p class="muted">শ্রেণি ও শিক্ষাবর্ষ অনুযায়ী ফি নির্ধারণ করুন।</p><form id="feeStructureForm"><div class="formgrid">${fieldHtml(['feeName','ফি-এর নাম','text',true])}${fieldHtml(['className','শ্রেণি','select',false,['সব শ্রেণি',...classes]])}${fieldHtml(['amount','পরিমাণ (₹)','number',true])}${fieldHtml(['frequency','ফি দেওয়ার ধরন','select',true,['এককালীন','মাসিক','ত্রৈমাসিক','বার্ষিক','প্রতি পরীক্ষা']])}${fieldHtml(['dueDay','প্রতি মাসে শেষ তারিখ (দিন)','number'])}${fieldHtml(['lateFinePerDay','দেরি ফি (প্রতি দিন ₹)','number'])}${fieldHtml(['academicYear','শিক্ষাবর্ষ','text'])}${fieldHtml(['notes','বিবরণ','textarea'])}</div><div class="formactions"><button class="btn">Fee Structure সংরক্ষণ</button></div></form></section><section class="panel"><div class="panelhead"><h2>সংরক্ষিত Fee Structure</h2><button class="btn secondary" data-action="csv" data-key="feeStructures">CSV Export</button></div>${rowsTable(structures,'এখনও ফি কাঠামো তৈরি হয়নি।',['ফি-এর নাম','শ্রেণি','পরিমাণ','ধরন','শিক্ষাবর্ষ','অ্যাকশন'],x=>`<tr><td>${esc(x.feeName)}</td><td>${esc(x.className||'সব শ্রেণি')}</td><td>${money(x.amount)}</td><td>${esc(x.frequency)}</td><td>${esc(x.academicYear||'—')}</td><td>${feeBtns('feeStructures',x._id)}</td></tr>`)}</section>`;
@@ -6880,7 +6947,37 @@ startSupabaseApp();
    tools.addEventListener('click',e=>{
      const b=e.target.closest('button');if(!b)return;
      if(b.dataset.mode){tools.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('active',x===b));const card=b.dataset.mode==='card';wrap.hidden=card;cards.hidden=!card;draw();}
-     if(b.hasAttribute('data-print')){const w=window.open('','_blank');if(!w){alert('প্রিন্টের জন্য Pop-up অনুমতি দিন');return}const clone=table.cloneNode(true);[...clone.querySelectorAll('tr')].forEach(tr=>{if(tr.style.display==='none')tr.remove()});w.document.write('<html><head><meta charset="utf-8"><title>পরীক্ষা ও মার্কশিট</title><style>body{font-family:Arial,sans-serif;padding:20px;color:#172554}table{width:100%;border-collapse:collapse}th,td{border:1px solid #aaa;padding:8px;text-align:left}th{background:#eef2ff}</style></head><body><h2>Paschim Mallickpara Shubhadisha Child Academy</h2>'+clone.outerHTML+'<script>window.onload=()=>window.print()<\\/script></body></html>');w.document.close();}
+     if(b.hasAttribute('data-print')){const w=window.open('','_blank');if(!w){alert('প্রিন্টের জন্য Pop-up অনুমতি দিন');return}const clone=table.cloneNode(true);[...clone.querySelectorAll('tr')].forEach(tr=>{if(tr.style.display==='none')tr.remove()});w.document.write('<html><head><meta charset="utf-8"><title>পরীক্ষা ও মার্কশিট</title><style>body{font-family:Arial,sans-serif;padding:20px;color:#172554}table{width:100%;border-collapse:collapse}th,td{border:1px solid #aaa;padding:8px;text-align:left}th{background:#eef2ff}</style>
+
+
+<style id="shubhadisha-menu-contrast-fix">
+/* Premium colourful ERP navigation: readable text on every menu card */
+.sidebar .erp-nav-section{background:linear-gradient(145deg,#fff,#fbfcff);border-color:#e5e9f5}
+.sidebar .erp-nav-heading{color:#4b5680!important;font-weight:900!important}
+.sidebar .erp-nav-heading span:nth-child(2){color:#46527d!important}
+.sidebar .erp-nav-heading i{color:#5d63a8!important}
+.sidebar .erp-nav-items .navbtn{
+  color:#172746!important;font-weight:800!important;text-shadow:none!important;
+  border:1px solid transparent!important;min-height:54px;
+  box-shadow:0 2px 7px rgba(31,48,87,.07);transition:background .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.sidebar .erp-nav-items .navbtn .ico{background:rgba(255,255,255,.78)!important;color:#243b68!important;border:1px solid rgba(45,65,105,.12);box-shadow:0 2px 5px rgba(25,45,80,.08)}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+1){background:linear-gradient(105deg,#e5efff,#f4f8ff)!important;border-color:#c8dcff!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+2){background:linear-gradient(105deg,#e5f8ef,#f4fcf7)!important;border-color:#c4ead5!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+3){background:linear-gradient(105deg,#f0eaff,#faf7ff)!important;border-color:#d9caff!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+4){background:linear-gradient(105deg,#fff0e5,#fff9f3)!important;border-color:#f5d6bd!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+5){background:linear-gradient(105deg,#ffeaf1,#fff7fa)!important;border-color:#f4cada!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+6){background:linear-gradient(105deg,#e4f7fb,#f4fcff)!important;border-color:#bfe6ef!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n+7){background:linear-gradient(105deg,#fff7dc,#fffdf2)!important;border-color:#f0dfa5!important}
+.sidebar .erp-nav-items .navbtn:nth-child(8n){background:linear-gradient(105deg,#e9edff,#f7f8ff)!important;border-color:#d1d9ff!important}
+.sidebar .erp-nav-items .navbtn:hover{filter:saturate(1.08);transform:translateX(2px);box-shadow:0 5px 12px rgba(31,48,87,.12)}
+.sidebar .erp-nav-items .navbtn.active{background:linear-gradient(105deg,#244b91,#347bc0)!important;color:#fff!important;border-color:#6db7ed!important;box-shadow:inset 4px 0 #9ce9ff,0 7px 16px rgba(29,78,145,.25)!important}
+.sidebar .erp-nav-items .navbtn.active .ico{background:#fff!important;color:#1e4d91!important;border-color:#d7e9ff!important}
+@media(max-width:720px){.sidebar .erp-nav-items .navbtn{min-height:58px;font-size:13px!important;padding:12px!important}.sidebar .erp-nav-heading{font-size:11px!important}}
+</style>
+
+
+</head><body><h2>Paschim Mallickpara Shubhadisha Child Academy</h2>'+clone.outerHTML+'<script>window.onload=()=>window.print()<\\/script></body></html>');w.document.close();}
      if(b.hasAttribute('data-csv')){const lines=[head,...[...body.querySelectorAll('tr')].filter(tr=>tr.style.display!=='none').map(tr=>[...tr.children].map(td=>td.innerText.trim()))];const csv=lines.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\\r\\n');const blob=new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='exam-records.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
    });
    wrap.dataset.examEnhanced='1';draw();

@@ -332,7 +332,25 @@ label{font-weight:600;line-height:1.55}
   acknowledgement:['Acknowledgement Card / শিক্ষার্থীর পরিচিতি',`<p>বিদ্যালয়ের Acknowledgement Card-এ শিক্ষার্থীর নাম, পিতা-মাতার নাম, শ্রেণি, Roll No., জন্মতারিখ, Admission Date, ঠিকানা ও যোগাযোগ নম্বর উল্লেখ থাকে। শিক্ষার্থীর পরিচিতি সংক্রান্ত তথ্য সঠিক আছে কি না অভিভাবককে যাচাই করতে হবে। ভুল থাকলে বিদ্যালয়ের অফিসে সংশোধনের জন্য জানাতে হবে।</p><p>এটি শিক্ষার্থীর পরিচিতি কার্ড; এটি পরীক্ষার Admit Card-এর বিকল্প নয়।</p>`],
   exam2026:['Examination Timetable · 2026',`<p>নিচে বিদ্যালয়ের প্রকাশিত ২০২৬ সালের পরীক্ষার সময়সূচি দেওয়া হলো। কোনো পরিবর্তন হলে বিদ্যালয়ের সর্বশেষ Notice-ই চূড়ান্ত বলে গণ্য হবে।</p><h3>1st Test Examination · 2026</h3><table class="detail-table"><tr><th>তারিখ</th><th>Pre-Primary / LKG</th><th>UKG</th><th>Std-1</th><th>Std-2 to 4</th></tr><tr><td>21 Apr</td><td>Bengali</td><td>Bengali</td><td>Bengali</td><td>Bengali</td></tr><tr><td>22 Apr</td><td>English</td><td>English</td><td>English</td><td>English</td></tr><tr><td>23 Apr</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td></tr><tr><td>24 Apr</td><td>Drawing & Poem</td><td>Drawing & Poem</td><td>—</td><td>History</td></tr><tr><td>27 Apr</td><td>—</td><td>—</td><td>General Studies</td><td>Geography</td></tr><tr><td>28 Apr</td><td>—</td><td>—</td><td>—</td><td>Science</td></tr><tr><td>29 Apr</td><td>—</td><td>GK</td><td>GK</td><td>GK</td></tr><tr><td>30 Apr</td><td>—</td><td>—</td><td>Hindi & Computer</td><td>Hindi & Computer</td></tr></table><h3>2nd Test Examination · 2026</h3><table class="detail-table"><tr><th>তারিখ</th><th>Pre-Primary / LKG</th><th>UKG</th><th>Std-1</th><th>Std-2 to 4</th></tr><tr><td>17 Aug</td><td>Bengali</td><td>Bengali</td><td>Bengali</td><td>Bengali</td></tr><tr><td>19 Aug</td><td>English</td><td>English</td><td>English</td><td>English</td></tr><tr><td>20 Aug</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td></tr><tr><td>21 Aug</td><td>Drawing & Poem</td><td>Drawing & Poem</td><td>—</td><td>History</td></tr><tr><td>24 Aug</td><td>—</td><td>—</td><td>General Studies</td><td>Geography</td></tr><tr><td>25 Aug</td><td>—</td><td>—</td><td>—</td><td>Science</td></tr><tr><td>28 Aug</td><td>—</td><td>GK</td><td>GK</td><td>GK</td></tr><tr><td>31 Aug</td><td>—</td><td>—</td><td>Hindi & Computer</td><td>Hindi & Computer</td></tr></table><h3>3rd Test Examination · 2026</h3><table class="detail-table"><tr><th>তারিখ</th><th>Pre-Primary / LKG</th><th>UKG</th><th>Std-1</th><th>Std-2 to 4</th></tr><tr><td>01 Dec</td><td>Bengali</td><td>Bengali</td><td>Bengali</td><td>Bengali</td></tr><tr><td>02 Dec</td><td>English</td><td>English</td><td>English</td><td>English</td></tr><tr><td>03 Dec</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td><td>Mathematics</td></tr><tr><td>04 Dec</td><td>Drawing & Poem</td><td>Drawing & Poem</td><td>—</td><td>History</td></tr><tr><td>07 Dec</td><td>—</td><td>—</td><td>General Studies</td><td>Geography</td></tr><tr><td>08 Dec</td><td>—</td><td>—</td><td>—</td><td>Science</td></tr><tr><td>09 Dec</td><td>—</td><td>GK</td><td>GK</td><td>GK</td></tr><tr><td>10 Dec</td><td>—</td><td>—</td><td>Hindi & Computer</td><td>Hindi & Computer</td></tr><tr><td>14 Dec</td><td>Work Education</td><td>Work Education</td><td>Work Education</td><td>Work Education</td></tr></table>`]
  };
- function open(key){const d=details[key]||details.about;title.textContent=d[0];body.innerHTML=String(d[1]).trim().startsWith('<')?d[1]:`<p>${d[1]}</p>`;if(key==='admission')body.insertAdjacentHTML('beforeend',formHTML());modal.classList.add('show');modal.setAttribute('aria-hidden','false');}
+ function open(key){
+  const d=details[key]||details.about,cms=window.__shubWebsiteCMS||{};
+  const safe=v=>String(v||'').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));
+  const safeUrl=v=>/^https:\/\//i.test(String(v||''))?safe(v):'';
+  let heading=d[0],content=String(d[1]).trim().startsWith('<')?d[1]:`<p>${safe(d[1])}</p>`;
+  if(key==='about'&&cms.aboutText){heading=cms.aboutTitle||'বিদ্যালয় সম্পর্কে বিস্তারিত';content=`<p style="white-space:pre-line;line-height:1.85">${safe(cms.aboutText)}</p>`;}
+  if(key==='academics'&&cms.academicText){heading=cms.academicTitle||'শিক্ষাক্রম ও শ্রেণি বিভাগ';content=`<div style="white-space:pre-line;line-height:1.85">${safe(cms.academicText)}</div>`;}
+  if(key==='rules'&&cms.rulesText){heading='বিদ্যালয়ের নিয়মাবলি';content=`<div style="white-space:pre-line;line-height:1.85">${safe(cms.rulesText)}</div>`;}
+  if(key==='admission'&&(cms.admissionTitle||cms.admissionText)){heading=cms.admissionTitle||'ভর্তি সংক্রান্ত তথ্য';content=`<p style="white-space:pre-line;line-height:1.85">${safe(cms.admissionText||d[1])}</p>`;}
+  if(key==='contact'){heading='যোগাযোগ ও বিদ্যালয়ের ঠিকানা';content=`<p>${safe(cms.schoolName||'Paschim Mallickpara Shubhadisha Child Academy')}</p><p>${safe(cms.address||'Paschim Mallickpara, Dhupguri, Jalpaiguri, West Bengal')}</p><p>${cms.phone?'ফোন: '+safe(cms.phone):''}${cms.email?(cms.phone?' · ':'')+'ইমেল: '+safe(cms.email):''}</p>`;}
+  if(key==='principal'&&(cms.principalName||cms.principalMessage)){heading=cms.principalName||'Principal’s Corner';content=`${safeUrl(cms.principalPhoto)?`<img src="${safeUrl(cms.principalPhoto)}" alt="Principal" style="width:120px;height:120px;object-fit:cover;border-radius:50%;float:left;margin:0 16px 12px 0">`:''}<p style="white-space:pre-line;line-height:1.85">${safe(cms.principalMessage||d[1])}</p>`;}
+  if(key==='teachers'&&(Array.isArray(cms.teacherProfiles)||cms.teacherNames||cms.teacherNote)){
+   heading='শিক্ষক-শিক্ষিকাদের পরিচিতি';const profiles=Array.isArray(cms.teacherProfiles)?cms.teacherProfiles:String(cms.teacherNames||'').split(/\r?\n/).map(name=>({name}));
+   content=`${cms.teacherNote?`<p>${safe(cms.teacherNote)}</p>`:''}<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">${profiles.filter(t=>t&&String(t.name||'').trim()).map(t=>`<article style="border:1px solid #dce8f5;border-radius:14px;padding:12px">${safeUrl(t.photo)?`<img src="${safeUrl(t.photo)}" alt="${safe(t.name)}" style="width:64px;height:64px;object-fit:cover;border-radius:50%">`:''}<h3>${safe(t.name)}</h3><p>${safe([t.designation,t.subject].filter(Boolean).join(' · '))}</p></article>`).join('')}</div>`;
+  }
+  title.textContent=heading;body.innerHTML=content;
+  if(key==='admission')body.insertAdjacentHTML('beforeend',formHTML());
+  modal.classList.add('show');modal.setAttribute('aria-hidden','false');
+ }
  function formHTML(){return `<h3>Admission Enquiry Form · 2027</h3><form id="publicAdmissionForm" class="detail-form">
  <label>শিক্ষার্থীর পূর্ণ নাম *<input name="student_name" maxlength="120" required></label>
  <label>জন্মতারিখ<input name="date_of_birth" type="date"></label>
@@ -582,24 +600,26 @@ async function loadWebsiteContent(){
   const aboutImg=document.querySelector('#about .about-art'); if(aboutImg && /^https:\/\//i.test(c.aboutImage||''))aboutImg.style.backgroundImage=`linear-gradient(90deg,rgba(20,35,70,.12),rgba(20,35,70,.12)),url("${c.aboutImage.replace(/["'()]/g,'')}")`;
   const principalH=document.querySelector('.principal-card .staff-copy h3'); if(principalH && c.principalName)principalH.textContent=c.principalName;
   const principalP=document.querySelector('.principal-card .staff-copy p'); if(principalP && c.principalMessage)principalP.textContent=c.principalMessage;
+  window.__shubWebsiteCMS=c;
   const teacherCard=document.querySelector('.staff-showcase .staff-card:not(.principal-card) .staff-copy');
-  if(teacherCard && Array.isArray(c.teacherProfiles)){
-   const oldList=teacherCard.querySelector('.cms-teacher-list'); if(oldList)oldList.remove();
-   const names=c.teacherProfiles.filter(x=>x&&String(x.name||'').trim());
-   if(names.length){const list=document.createElement('div');list.className='cms-teacher-list';list.style.cssText='display:grid;gap:6px;margin-top:10px';
-    names.forEach(t=>{const item=document.createElement('div');item.textContent=[t.name,t.subject].filter(Boolean).join(' · ');list.appendChild(item);});
-    teacherCard.appendChild(list);}
-  } else if(teacherCard && typeof c.teacherNames==='string' && c.teacherNames.trim()){
-   const oldList=teacherCard.querySelector('.cms-teacher-list'); if(oldList)oldList.remove();
-   const list=document.createElement('div');list.className='cms-teacher-list';list.style.cssText='display:grid;gap:6px;margin-top:10px';
-   c.teacherNames.split(/\\r?\\n/).map(x=>x.trim()).filter(Boolean).forEach(name=>{const item=document.createElement('div');item.textContent=name;list.appendChild(item);});
-   teacherCard.appendChild(list);
+  if(teacherCard){
+   const oldList=teacherCard.querySelector('.cms-teacher-list');if(oldList)oldList.remove();
+   const oldNote=teacherCard.querySelector('.cms-teacher-note');if(oldNote)oldNote.remove();
+   if(c.teacherNote){const note=document.createElement('p');note.className='cms-teacher-note';note.textContent=c.teacherNote;teacherCard.appendChild(note);}
+   const profiles=Array.isArray(c.teacherProfiles)?c.teacherProfiles.filter(t=>t&&String(t.name||'').trim()):String(c.teacherNames||'').split(/\r?\n/).map(name=>({name:name.trim()})).filter(t=>t.name);
+   if(profiles.length){const list=document.createElement('div');list.className='cms-teacher-list';list.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px';
+    profiles.forEach(t=>{const item=document.createElement('div');item.style.cssText='display:flex;align-items:center;gap:10px;padding:10px;border:1px solid #dce8f5;border-radius:12px;background:#fff';if(/^https:\/\//i.test(t.photo||'')){const img=document.createElement('img');img.src=t.photo;img.alt=t.name;img.loading='lazy';img.style.cssText='width:48px;height:48px;object-fit:cover;border-radius:50%';item.appendChild(img);}const info=document.createElement('div');info.style.minWidth='0';const name=document.createElement('b');name.textContent=t.name;name.style.display='block';info.appendChild(name);const meta=[t.designation,t.subject].filter(Boolean).join(' · ');if(meta){const small=document.createElement('small');small.textContent=meta;info.appendChild(small);}item.appendChild(info);list.appendChild(item);});teacherCard.appendChild(list);}
   }
   const principalImg=document.querySelector('.principal-card .staff-avatar'); if(principalImg && /^https:\/\//i.test(c.principalPhoto||'')){principalImg.textContent='';principalImg.style.backgroundImage=`url("${c.principalPhoto.replace(/["'()]/g,'')}")`;principalImg.style.backgroundSize='cover';principalImg.style.backgroundPosition='center';}
+  const academicHead=document.querySelector('#academic .section-head h2');if(academicHead&&c.academicTitle)academicHead.textContent=c.academicTitle;
+  const academicIntro=document.querySelector('#academic .section-head p');if(academicIntro&&c.academicText){academicIntro.textContent=c.academicText;academicIntro.style.whiteSpace='pre-line';}
+  const rulesCard=document.querySelector('[data-detail=\"rules\"]');if(rulesCard&&c.rulesText){const p=rulesCard.querySelector('p');if(p)p.textContent=c.rulesText.slice(0,150)+(c.rulesText.length>150?'…':'');}
   const admissionH=document.querySelector('#admission .admission-band h2');if(admissionH&&c.admissionTitle)admissionH.textContent=c.admissionTitle;
   const admissionP=document.querySelector('#admission .admission-band p');if(admissionP&&c.admissionText)admissionP.textContent=c.admissionText;
-  const contactP=document.querySelector('#contact .contact-box p');if(contactP&&c.phone)contactP.textContent='বিদ্যালয় অফিস: '+c.phone+(c.email?' · ইমেল: '+c.email:'');
+  const contactP=document.querySelector('#contact .contact-box p');if(contactP&&(c.phone||c.email))contactP.textContent=[c.phone?'বিদ্যালয় অফিস: '+c.phone:'',c.email?'ইমেল: '+c.email:''].filter(Boolean).join(' · ');
   const contactLines=document.querySelector('#contact .contact-line span:last-child');if(contactLines&&c.address)contactLines.textContent=c.address;
+  const schoolLine=document.querySelector('#contact .contact-line:nth-child(3) span:last-child');if(schoolLine&&c.schoolName)schoolLine.textContent=c.schoolName;
+  const footerBrand=document.querySelector('footer .footbrand');if(footerBrand&&c.schoolName)footerBrand.textContent=c.schoolName;
   if(c.schoolName)document.title=c.schoolName+' | Official Website';
   if(c.bannerImage && /^https:\/\//i.test(c.bannerImage)){const visual=document.querySelector('#home .hero-visual');if(visual){const img=visual.querySelector('.school-card img');if(img)img.src=c.bannerImage;}}
  }catch(e){console.warn('Website CMS content unavailable (check existing portal_shared_data SELECT policy):',e.message||e);}
@@ -610,6 +630,14 @@ async function boot(){
  const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;
  await loadWebsiteContent();
  await renderGalleryHome();
+ // Keep an already-open public website in sync with CMS edits made in the Admin Portal.
+ // The public page still loads the latest content immediately on every fresh visit.
+ if(!window.__shubWebsiteCMSRefreshTimer){
+  window.__shubWebsiteCMSRefreshTimer=setInterval(()=>{
+   if(document.visibilityState==='visible')loadWebsiteContent();
+  },20000);
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadWebsiteContent();});
+ }
  if(data.session){try{await showPortal(data.session.user);}catch(e){console.warn(e);}}
 }
 boot().catch(e=>console.warn('Website initialization:',e));
